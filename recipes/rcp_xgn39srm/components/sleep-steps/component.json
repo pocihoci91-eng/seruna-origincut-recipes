@@ -1,0 +1,76 @@
+{
+  "componentId": "sleep-steps",
+  "componentVersion": 1,
+  "descriptionKey": "components.sleep-steps.description",
+  "discovery": {
+    "previewExampleId": "default",
+    "summaryEn": "Two line heading and a numbered example."
+  },
+  "entry": "src/main.js",
+  "examples": [
+    {
+      "id": "default",
+      "path": "examples/default.json"
+    },
+    {
+      "id": "variant",
+      "path": "examples/variant.json"
+    }
+  ],
+  "generatorApiVersion": 2,
+  "graphics": {
+    "backend": "webgl2",
+    "library": {
+      "apiVersion": 3,
+      "id": "origin-scene"
+    }
+  },
+  "kind": "origin-generator-component",
+  "logicalSurface": {
+    "width": 1080,
+    "height": 1920
+  },
+  "labelKey": "components.sleep-steps.label",
+  "output": {
+    "background": {
+      "mode": "transparent"
+    },
+    "surface": "rgba"
+  },
+  "propsSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "line2": {
+        "type": "string"
+      },
+      "step": {
+        "type": "string"
+      },
+      "y": {
+        "type": "number",
+        "minimum": 118,
+        "maximum": 1680
+      },
+      "color": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "title",
+      "line2",
+      "step",
+      "y",
+      "color"
+    ]
+  },
+  "runtime": "web-generator",
+  "schemaVersion": 1,
+  "sourceDuration": {
+    "ticks": 1500000,
+    "timescale": 1000000
+  }
+}

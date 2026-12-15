@@ -1,0 +1,88 @@
+{
+  "componentId": "pad-check",
+  "componentVersion": 1,
+  "descriptionKey": "components.pad-check.description",
+  "discovery": {
+    "previewExampleId": "default",
+    "summaryEn": "Three labels appear beside an unfolded product."
+  },
+  "entry": "src/main.js",
+  "examples": [
+    {
+      "id": "default",
+      "path": "examples/default.json"
+    },
+    {
+      "id": "variant",
+      "path": "examples/variant.json"
+    }
+  ],
+  "generatorApiVersion": 2,
+  "graphics": {
+    "backend": "webgl2",
+    "library": {
+      "apiVersion": 3,
+      "id": "origin-scene"
+    }
+  },
+  "kind": "origin-generator-component",
+  "logicalSurface": {
+    "width": 1080,
+    "height": 1920
+  },
+  "labelKey": "components.pad-check.label",
+  "output": {
+    "background": {
+      "mode": "transparent"
+    },
+    "surface": "rgba"
+  },
+  "propsSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "top": {
+        "type": "string"
+      },
+      "middle": {
+        "type": "string"
+      },
+      "bottom": {
+        "type": "string"
+      },
+      "x": {
+        "type": "number",
+        "minimum": 52,
+        "maximum": 833
+      },
+      "y": {
+        "type": "number",
+        "minimum": 517,
+        "maximum": 1400
+      },
+      "gap": {
+        "type": "number",
+        "minimum": 120,
+        "maximum": 395
+      },
+      "color": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "top",
+      "middle",
+      "bottom",
+      "x",
+      "y",
+      "gap",
+      "color"
+    ]
+  },
+  "runtime": "web-generator",
+  "schemaVersion": 1,
+  "sourceDuration": {
+    "ticks": 1700000,
+    "timescale": 1000000
+  }
+}

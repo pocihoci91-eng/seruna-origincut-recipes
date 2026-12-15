@@ -1,0 +1,94 @@
+{
+  "componentId": "split-cues",
+  "componentVersion": 1,
+  "descriptionKey": "components.split-cues.description",
+  "discovery": {
+    "previewExampleId": "default",
+    "summaryEn": "A hand drawn ring with three rising dashed arrows."
+  },
+  "entry": "src/main.js",
+  "examples": [
+    {
+      "id": "default",
+      "path": "examples/default.json"
+    },
+    {
+      "id": "variant",
+      "path": "examples/variant.json"
+    }
+  ],
+  "generatorApiVersion": 2,
+  "graphics": {
+    "backend": "webgl2",
+    "library": {
+      "apiVersion": 3,
+      "id": "origin-scene"
+    }
+  },
+  "kind": "origin-generator-component",
+  "logicalSurface": {
+    "width": 1080,
+    "height": 1920
+  },
+  "labelKey": "components.split-cues.label",
+  "output": {
+    "background": {
+      "mode": "transparent"
+    },
+    "surface": "rgba"
+  },
+  "propsSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "x": {
+        "type": "number",
+        "minimum": 291,
+        "maximum": 789
+      },
+      "y": {
+        "type": "number",
+        "minimum": 206,
+        "maximum": 803
+      },
+      "rx": {
+        "type": "number",
+        "minimum": 62,
+        "maximum": 270
+      },
+      "ry": {
+        "type": "number",
+        "minimum": 34,
+        "maximum": 166
+      },
+      "x2": {
+        "type": "number",
+        "minimum": 255,
+        "maximum": 825
+      },
+      "base": {
+        "type": "number",
+        "minimum": 1470,
+        "maximum": 1840
+      },
+      "color": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "x",
+      "y",
+      "rx",
+      "ry",
+      "x2",
+      "base",
+      "color"
+    ]
+  },
+  "runtime": "web-generator",
+  "schemaVersion": 1,
+  "sourceDuration": {
+    "ticks": 2150000,
+    "timescale": 1000000
+  }
+}

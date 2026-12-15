@@ -1,0 +1,890 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "directory": "recipes/rcp_xgn39srm",
+      "metadata": {
+        "schemaVersion": 2,
+        "recipeId": "rcp_xgn39srm",
+        "name": "SERUNA · 睡眠腰带成片剪辑",
+        "usage": "usage.md",
+        "components": [
+          {
+            "componentId": "hook-label",
+            "directory": "components/hook-label"
+          },
+          {
+            "componentId": "price-pop",
+            "directory": "components/price-pop"
+          },
+          {
+            "componentId": "deal-drop",
+            "directory": "components/deal-drop"
+          },
+          {
+            "componentId": "impact-hit",
+            "directory": "components/impact-hit"
+          },
+          {
+            "componentId": "twin-cannons",
+            "directory": "components/twin-cannons"
+          },
+          {
+            "componentId": "brand-flare",
+            "directory": "components/brand-flare"
+          },
+          {
+            "componentId": "ice-type",
+            "directory": "components/ice-type"
+          },
+          {
+            "componentId": "focus-sub",
+            "directory": "components/focus-sub"
+          },
+          {
+            "componentId": "guide-arrow",
+            "directory": "components/guide-arrow"
+          },
+          {
+            "componentId": "gold-dust",
+            "directory": "components/gold-dust"
+          },
+          {
+            "componentId": "closing-ask",
+            "directory": "components/closing-ask"
+          },
+          {
+            "componentId": "air-lines",
+            "directory": "components/air-lines"
+          },
+          {
+            "componentId": "compare-vs",
+            "directory": "components/compare-vs"
+          },
+          {
+            "componentId": "sleep-steps",
+            "directory": "components/sleep-steps"
+          },
+          {
+            "componentId": "split-cues",
+            "directory": "components/split-cues"
+          },
+          {
+            "componentId": "pad-check",
+            "directory": "components/pad-check"
+          },
+          {
+            "componentId": "gap-marks",
+            "directory": "components/gap-marks"
+          },
+          {
+            "componentId": "soft-note",
+            "directory": "components/soft-note"
+          }
+        ],
+        "kind": "composition",
+        "description": "一份竖屏剪辑配方，按当前对白和实拍自动安排开场、产品展示与收尾。含 18 个透明组件，可改字、调色、移位。活动只按当期授权口播使用。",
+        "cover": "cover.jpg",
+        "dependencies": [
+          {
+            "path": "LICENSE-Tween.txt",
+            "kind": "file",
+            "role": "license"
+          }
+        ],
+        "license": "LICENSE.txt",
+        "references": [
+          {
+            "path": "guides/edit.md",
+            "title": "从原声到时间线",
+            "readWhen": "剪辑新素材、改变时长、决定取舍和检查动作时阅读。"
+          },
+          {
+            "path": "guides/layers.md",
+            "title": "18 个透明组件与声音落点",
+            "readWhen": "添加花字、比较标记、转场、声音和调整位置时阅读。"
+          }
+        ]
+      },
+      "inventory": [
+        {
+          "path": "LICENSE-Tween.txt",
+          "kind": "file",
+          "role": "license",
+          "mediaType": "application/octet-stream",
+          "byteSize": 1166,
+          "sha256": "sha256:c95fecd88f2709bfc34e4d1f1ccc36d17048990e6ba26c283cfecdef0432936b"
+        },
+        {
+          "path": "LICENSE.txt",
+          "kind": "file",
+          "role": "license",
+          "mediaType": "application/octet-stream",
+          "byteSize": 404,
+          "sha256": "sha256:55a5280e6d2e6c4f2293370802b0dd2e347fe4787c1547ff80c1e95723070144"
+        },
+        {
+          "path": "components/air-lines/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1438,
+          "sha256": "sha256:7d1cdb5a17683a66f2371110e97c706d3ac973d35fd04418c0754e4dbbdb332a"
+        },
+        {
+          "path": "components/air-lines/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 79,
+          "sha256": "sha256:35b6be91b0aaf561bccbef4d45d94e1289f3393353ee87c498b0ca62d186e9c0"
+        },
+        {
+          "path": "components/air-lines/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 80,
+          "sha256": "sha256:4773ed507c09c8913dd541c9c701d9c63f1df8d4d564470365909092650b8431"
+        },
+        {
+          "path": "components/air-lines/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 178,
+          "sha256": "sha256:ba671176019b7a4ff2867aa42d0d32f04def5ac36f099218a9b53610e16892ae"
+        },
+        {
+          "path": "components/air-lines/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11110,
+          "sha256": "sha256:bc708ab15adf2f7fde8af9f835fd17f1de4e1037e1f7d33607044874dc1f6713"
+        },
+        {
+          "path": "components/brand-flare/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1510,
+          "sha256": "sha256:928fd9bbd20b8fb926411ca2f4528de0c03cff86593db62c04e528e81be50566"
+        },
+        {
+          "path": "components/brand-flare/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 103,
+          "sha256": "sha256:5ce0a1c12f4dc18b04c2d33d6128e59cc172e007f8a6579c8e62b438d29aa536"
+        },
+        {
+          "path": "components/brand-flare/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 116,
+          "sha256": "sha256:38a92b2204f7aa6ad7a33c81006a6d99c270a8170e9e6ae7655ecea9ef3c6679"
+        },
+        {
+          "path": "components/brand-flare/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 185,
+          "sha256": "sha256:4a14d71e45faa83e73e1ef75c19df454f84230a377984ff80b17031a5b1b5501"
+        },
+        {
+          "path": "components/brand-flare/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11112,
+          "sha256": "sha256:bce96c9f119bcf485620147f5590246a33eeb033efb45a32ad08427e54201e7d"
+        },
+        {
+          "path": "components/closing-ask/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1509,
+          "sha256": "sha256:959e1f23f3420e38742954f1bd9611ba88757c5d840404052ad053fe523549b7"
+        },
+        {
+          "path": "components/closing-ask/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 113,
+          "sha256": "sha256:0d7d36d35222a65300d16e301085505a28db0770ec0058498269d0f08336b13a"
+        },
+        {
+          "path": "components/closing-ask/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 125,
+          "sha256": "sha256:8ee858d96a4629d863771543d13177484a1c2646cd01369b986cb1dbea5a27c1"
+        },
+        {
+          "path": "components/closing-ask/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 162,
+          "sha256": "sha256:aa86852de8120e1a367ea582b5fcc1b15c60351e93d99db626a9ef9cb9da6c1d"
+        },
+        {
+          "path": "components/closing-ask/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11112,
+          "sha256": "sha256:3ff8e6a0758816e669ef6fc2478d6d9b6ef2d61d43a37ffab6df35dd6d7f5655"
+        },
+        {
+          "path": "components/compare-vs/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1530,
+          "sha256": "sha256:1860c41015c9e6ff70fa80e8e1825db44e17b13362c7e1c5ba0d9d584b12f593"
+        },
+        {
+          "path": "components/compare-vs/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 141,
+          "sha256": "sha256:83010fc796bde07337a0ee880af44196b7de66d501714e42e9194fa740d01ffc"
+        },
+        {
+          "path": "components/compare-vs/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 141,
+          "sha256": "sha256:8ed2583b28a65115ea158832efbf5fba7b846288af193e498f4aed38e08e5d40"
+        },
+        {
+          "path": "components/compare-vs/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 183,
+          "sha256": "sha256:4b27749e0d5ea2630ebf28ce91ebb5e90d0686f37c92d6802cce4d43be758b1f"
+        },
+        {
+          "path": "components/compare-vs/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 3766,
+          "sha256": "sha256:6ad04cb86284b0520013a73c74908dac568474600087aaf83ec72423a93322af"
+        },
+        {
+          "path": "components/deal-drop/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1504,
+          "sha256": "sha256:b34f30ac6157ef40c191a31f99351779315d2aba9006aa0bc290741d4542e88f"
+        },
+        {
+          "path": "components/deal-drop/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 110,
+          "sha256": "sha256:93a7c2dbb7417d999f16f5754700ccee7072d152079219e362d23d50e96a5ea6"
+        },
+        {
+          "path": "components/deal-drop/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 119,
+          "sha256": "sha256:0d0c4484b5b6339b6fc4c3cecb0b4d04743e2546f6b511da265619fa73f95b6a"
+        },
+        {
+          "path": "components/deal-drop/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 181,
+          "sha256": "sha256:20c994b7e9eab769e76d3b8b4031c5257e869ca9ea9a62da9ea728de8a44aa9d"
+        },
+        {
+          "path": "components/deal-drop/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11110,
+          "sha256": "sha256:4c165aec357abecb49dde4b41a9830b8a119a5851b30e6d3c742ed0c5a454fbc"
+        },
+        {
+          "path": "components/focus-sub/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1573,
+          "sha256": "sha256:5f7b605b6d8be94e80e3775b8a30ca9ea00f54883bda9f261d94b508399b39c2"
+        },
+        {
+          "path": "components/focus-sub/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 155,
+          "sha256": "sha256:6f565c507545fd74b4ac06c4ba62a8746aa317067a826ae9730be0e0fcb4ca27"
+        },
+        {
+          "path": "components/focus-sub/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 158,
+          "sha256": "sha256:f5267f68a276469598ca31ed0753fa16b9351eba5f1c09c690dfa82fc1f29feb"
+        },
+        {
+          "path": "components/focus-sub/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 178,
+          "sha256": "sha256:e38f9c32303f34fb9109fec8049d3bd05624e8e026385ffedb680aa5f8012834"
+        },
+        {
+          "path": "components/focus-sub/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11110,
+          "sha256": "sha256:9c0f6faf16214f823e941152fb169e8d8ea31d5313c5c50b2d6d0d01a19214e0"
+        },
+        {
+          "path": "components/gap-marks/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1667,
+          "sha256": "sha256:a01a05fc11216e982eae35530b7d7ceea104cd5a06fcff4056cf3952fa51578c"
+        },
+        {
+          "path": "components/gap-marks/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 114,
+          "sha256": "sha256:696e794c813c6ddea7864526c1bc9cab904579f8275bf6b95c10306337f3dfa3"
+        },
+        {
+          "path": "components/gap-marks/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 118,
+          "sha256": "sha256:80290ddd83b1ea6381f7e9ea952b6c41df34230c1694234fa912396f1f63acd5"
+        },
+        {
+          "path": "components/gap-marks/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 175,
+          "sha256": "sha256:121d2a37fe7816fec9b5282fe64ab7f8de767262060c0d381c49fd03eed030ea"
+        },
+        {
+          "path": "components/gap-marks/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 3765,
+          "sha256": "sha256:a1536ff4afb6f96a7fc6f06df049b2a1c88d0034585db3b88c69544b948666bd"
+        },
+        {
+          "path": "components/gold-dust/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1250,
+          "sha256": "sha256:1d4e7ba377758aa06044bad614b0aa27b8f2279a42a7497885e1fb10a4539b32"
+        },
+        {
+          "path": "components/gold-dust/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 42,
+          "sha256": "sha256:0e86d3ab4b19198b0d9bc73b1bb212da8bef30fa0870434c5de371bb4d0f8469"
+        },
+        {
+          "path": "components/gold-dust/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 42,
+          "sha256": "sha256:79212ffad9536d5cd22d6e92c00491eade6ba65826d0fd4b58ba34fefd1a9d75"
+        },
+        {
+          "path": "components/gold-dust/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 163,
+          "sha256": "sha256:b09abbb13d3e52e6c5b7018ef28842d6068cb85040b18421bf6d50e3611c4e99"
+        },
+        {
+          "path": "components/gold-dust/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11110,
+          "sha256": "sha256:c040daa99fa2b85a524e36e56c98b3b16b2aaabcc2043fe62068f9baaa6d11a2"
+        },
+        {
+          "path": "components/guide-arrow/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1562,
+          "sha256": "sha256:a521a89d64a568aa606679d8749706360e526483388cd5cc2cc7182966875473"
+        },
+        {
+          "path": "components/guide-arrow/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 98,
+          "sha256": "sha256:2a369fe64aaf11c438fc9a5f07341a058672035c940b73fb78eaac1899f8e881"
+        },
+        {
+          "path": "components/guide-arrow/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 99,
+          "sha256": "sha256:15ea663f90b8f2c7a40c5e9826e6bd49744b09f8e2312e10073628b4eb65d6b1"
+        },
+        {
+          "path": "components/guide-arrow/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 179,
+          "sha256": "sha256:feee8a9b2c8d55aea0aa6cc931fae71822b96a1d34db058ed1c2cf1db5a4550a"
+        },
+        {
+          "path": "components/guide-arrow/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11112,
+          "sha256": "sha256:38f479b6c588dd9a8a6e83dc6193ca45c7d45976a7adb8ff10c0024d67073911"
+        },
+        {
+          "path": "components/hook-label/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1521,
+          "sha256": "sha256:a9d9c0669d108c243bb2594f8e912adf5068ad28401d6076992b7dc499b003e1"
+        },
+        {
+          "path": "components/hook-label/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 121,
+          "sha256": "sha256:fe205c41aa24071e17b01840e70a01701144215d0b88b03570ac975c965c140e"
+        },
+        {
+          "path": "components/hook-label/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 128,
+          "sha256": "sha256:4daec2cc56404026a5611070cf5bfae29a01d3c3de855194c4b833100169328a"
+        },
+        {
+          "path": "components/hook-label/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 165,
+          "sha256": "sha256:7be688c2443e0ba5d0f2a256141b60437a85654eccca80ac70c4abf27a4d4d0e"
+        },
+        {
+          "path": "components/hook-label/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11111,
+          "sha256": "sha256:ff8b6e060aaef23747c3089e2b662f9779065f9a55c521b5a856b92268145fb8"
+        },
+        {
+          "path": "components/ice-type/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1513,
+          "sha256": "sha256:2454c918bdececbdf140307f12d612d3cb5c21a5b2dd2befc4651edb2f672ba0"
+        },
+        {
+          "path": "components/ice-type/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 116,
+          "sha256": "sha256:00632792561e1975dc32b0e66b8fef0cd00181a4195cf559b374b1f919982630"
+        },
+        {
+          "path": "components/ice-type/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 125,
+          "sha256": "sha256:9d8aaa403afe54dd70f25d665ab2d608116b0f18f6c68d7388d0bef791aecd32"
+        },
+        {
+          "path": "components/ice-type/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 167,
+          "sha256": "sha256:641223e19983c49b08ad2ac81013d86ce3f90e1bbdc6a98f2e21ffe4cef18f98"
+        },
+        {
+          "path": "components/ice-type/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11109,
+          "sha256": "sha256:e8fbd54971ae927e19e31bcb30b18dd4e7d78299a1f5bc3ea11a92574706313e"
+        },
+        {
+          "path": "components/impact-hit/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1514,
+          "sha256": "sha256:180139b736a0ddf701dc48f2f7d91fd386e7f21c0fc04d8914cd22e2ba17cf91"
+        },
+        {
+          "path": "components/impact-hit/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 107,
+          "sha256": "sha256:7c569fc1f23f24488f631b3fb088f501d3a4ab3a757c8763454b96ec3cbaf998"
+        },
+        {
+          "path": "components/impact-hit/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 113,
+          "sha256": "sha256:9283fbd669e0f70512655f38eb7d5127efff3261f5eef3bcd9b710328078bf4c"
+        },
+        {
+          "path": "components/impact-hit/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 183,
+          "sha256": "sha256:483a36bcc511312498ddfd7350e069e272e673ead3cd50279c2b6b4159ce5424"
+        },
+        {
+          "path": "components/impact-hit/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11111,
+          "sha256": "sha256:09483b49297ebffe5c2975bb0055627f0e09df5b4506aaf5f38232a9c351689c"
+        },
+        {
+          "path": "components/pad-check/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1754,
+          "sha256": "sha256:370cf52da5cdb8a0ee5d08f55ba0b125e9ed5bab7094a26ccd986f8d61e09e95"
+        },
+        {
+          "path": "components/pad-check/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 168,
+          "sha256": "sha256:5df7653258937e8149273346401afcb5bf829308727d654e33fdfa37d479543d"
+        },
+        {
+          "path": "components/pad-check/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 156,
+          "sha256": "sha256:ed04be1d3d5e467bec283ed1d91b25ce251f826404d44dc70cfb0205149d98c9"
+        },
+        {
+          "path": "components/pad-check/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 190,
+          "sha256": "sha256:457dee1a3194e9cde4dbb14048900b33aed9e22a3e3b83c928f7894a4277a85c"
+        },
+        {
+          "path": "components/pad-check/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 3765,
+          "sha256": "sha256:538a17b4978e94df0b397a04cee47fea4a77a74a7fc6f7f44c6522155871ba87"
+        },
+        {
+          "path": "components/price-pop/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1508,
+          "sha256": "sha256:9c58f05ab99f8c484f95963ab68a8a7626024104b071b634f86e229d7d459c41"
+        },
+        {
+          "path": "components/price-pop/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 110,
+          "sha256": "sha256:33f876602afd0afeaa3019b3f7ce40a20a811af94dbfb1c554db2ed45c4546d3"
+        },
+        {
+          "path": "components/price-pop/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 122,
+          "sha256": "sha256:52538f2265f8c5ed814317d531b4573c648287460ec4b5db7ccdb6dfb30421ba"
+        },
+        {
+          "path": "components/price-pop/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 181,
+          "sha256": "sha256:0a55460baa5d2e875066f976bde5259287e30b64ac36628a69d699d2e1547815"
+        },
+        {
+          "path": "components/price-pop/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11110,
+          "sha256": "sha256:c94a7ff25c91c5346c8c977c431d2950ffaeda31d497f0d85bec1ae879217642"
+        },
+        {
+          "path": "components/sleep-steps/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1524,
+          "sha256": "sha256:7c3f7519c846b8d4e28ee3e4eb8133a60891ba39d53e6652fe4697f233ea5bb8"
+        },
+        {
+          "path": "components/sleep-steps/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 153,
+          "sha256": "sha256:29b2b3c47ca926dbfe0ee4a20681842b2adef857b1eaa73f3669f050516a8b9a"
+        },
+        {
+          "path": "components/sleep-steps/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 153,
+          "sha256": "sha256:ac636afcb5c22d82a1b93412edf15369800237c08c6100d3fd442c0d08215b93"
+        },
+        {
+          "path": "components/sleep-steps/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 179,
+          "sha256": "sha256:bf36199f000e2692bc36fca39899a2a8d79a5e73b235d4d92ad792e8dec286c2"
+        },
+        {
+          "path": "components/sleep-steps/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 3767,
+          "sha256": "sha256:f1c8308ae8d448ee51a09e712974eb8c92582d62411ec250b0f5d806cb164b6e"
+        },
+        {
+          "path": "components/soft-note/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1454,
+          "sha256": "sha256:511d65867092fd918ff353246394c72e5dc12da9a021fa70c1e1fda2c582384c"
+        },
+        {
+          "path": "components/soft-note/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 131,
+          "sha256": "sha256:0973cc4499aa2f8aa2cc315c344d20bd10358cb031e245038a521a8d906f9dd2"
+        },
+        {
+          "path": "components/soft-note/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 152,
+          "sha256": "sha256:3e6c0a8a615fa6cb5853bce258c24acdbd73e4d2dc2cab80724778b9ea64c4b1"
+        },
+        {
+          "path": "components/soft-note/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 190,
+          "sha256": "sha256:2d082237c5a28a8ada0a2b2e40a811ebd1be3373a275a9a4a7563fec1b62a96e"
+        },
+        {
+          "path": "components/soft-note/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 3765,
+          "sha256": "sha256:692757bf1f5e5115fdcda2f18e97de3a8e11b88a7125c6f53a008f8a21c937ba"
+        },
+        {
+          "path": "components/split-cues/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1894,
+          "sha256": "sha256:940bbf7838d092c7b4794bc8719e742bae1552ba7650193ab4880aa026674062"
+        },
+        {
+          "path": "components/split-cues/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 146,
+          "sha256": "sha256:fac119ec536f09c8933a841b341ccfa27203f1effdefbdfa74b4ac07499c2595"
+        },
+        {
+          "path": "components/split-cues/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 145,
+          "sha256": "sha256:8a7652ff1f6bcc9829665eb3ad1307dd66fdf84eca51a99af2b96bd10be51a66"
+        },
+        {
+          "path": "components/split-cues/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 198,
+          "sha256": "sha256:7854f84b0ebe099149d1d411e681ce39588cc21581e15d21aa5b4f0879df39cb"
+        },
+        {
+          "path": "components/split-cues/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 3766,
+          "sha256": "sha256:f1007c8d7f1f3a62a3ef42db42093a956732a8ac5768772be4c60d8f20ac397e"
+        },
+        {
+          "path": "components/twin-cannons/component.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 1274,
+          "sha256": "sha256:93dfdff06becea90d48466526b076edbdeec368e1eb07a714b8e9651d4e31127"
+        },
+        {
+          "path": "components/twin-cannons/examples/default.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 43,
+          "sha256": "sha256:2b1dbb6da4fae34c5eefd634dbb685c07ad2aeb5a24d48fbc504defcc500e727"
+        },
+        {
+          "path": "components/twin-cannons/examples/variant.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 43,
+          "sha256": "sha256:d1614596d3224c790756a38374fd288a4fe6ea16b964c3823efdd589e3c03672"
+        },
+        {
+          "path": "components/twin-cannons/locales/zh-CN.json",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/json",
+          "byteSize": 185,
+          "sha256": "sha256:25ce58a0e9dcd3c858571567503d7fed4ef256c3f11abddc86529d36b008cdfc"
+        },
+        {
+          "path": "components/twin-cannons/src/main.js",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/javascript",
+          "byteSize": 11113,
+          "sha256": "sha256:29b946b3f88abf347507a8d281e5554ef37a41957614faf50ca68d09a554a2bd"
+        },
+        {
+          "path": "cover.jpg",
+          "kind": "file",
+          "role": "cover",
+          "mediaType": "image/jpeg",
+          "byteSize": 339645,
+          "sha256": "sha256:3f097df33545ff3caf7ce64db6301b4b58e3aee3cc189c876afb6c27dfb877f8"
+        },
+        {
+          "path": "guides/edit.md",
+          "kind": "file",
+          "role": "guide",
+          "mediaType": "text/markdown",
+          "byteSize": 4570,
+          "sha256": "sha256:75f58c87f057bfaf618873702a8f282f59d48442a13b1dda6fecebf85c91fbfe"
+        },
+        {
+          "path": "guides/layers.md",
+          "kind": "file",
+          "role": "guide",
+          "mediaType": "text/markdown",
+          "byteSize": 3686,
+          "sha256": "sha256:a707cd707339199caf4553f727122944fc4dba6c748a2b2a47cc8e5000a8f25c"
+        },
+        {
+          "path": "resource.json",
+          "kind": "file",
+          "role": "metadata",
+          "mediaType": "application/json",
+          "byteSize": 2576,
+          "sha256": "sha256:5005d821aca366ffa72f705044784c7c74fe50beaa746b42b62ba5c49bba3df6"
+        },
+        {
+          "path": "usage.md",
+          "kind": "file",
+          "role": "guide",
+          "mediaType": "text/markdown",
+          "byteSize": 1810,
+          "sha256": "sha256:d2ab6af5a8fff3e80dd93df552cac9b5a425c7f2072c6ddb315d37e0f98a3957"
+        }
+      ],
+      "contentDigest": "sha256:f7e1a7dbd44dd85d19a2dae8072b94b432e7db14b6a71d2d0ae75e77dabb8209"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "componentId": "focus-sub",
+  "componentVersion": 1,
+  "descriptionKey": "components.focus-sub.description",
+  "discovery": {
+    "previewExampleId": "default",
+    "summaryEn": "A caption highlights key words in a spoken line."
+  },
+  "entry": "src/main.js",
+  "examples": [
+    {
+      "id": "default",
+      "path": "examples/default.json"
+    },
+    {
+      "id": "variant",
+      "path": "examples/variant.json"
+    }
+  ],
+  "generatorApiVersion": 2,
+  "graphics": {
+    "backend": "webgl2",
+    "library": {
+      "apiVersion": 3,
+      "id": "origin-scene"
+    }
+  },
+  "kind": "origin-generator-component",
+  "logicalSurface": {
+    "width": 1080,
+    "height": 1920
+  },
+  "labelKey": "components.focus-sub.label",
+  "output": {
+    "background": {
+      "mode": "transparent"
+    },
+    "surface": "rgba"
+  },
+  "propsSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "x": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1080
+      },
+      "y": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1920
+      },
+      "title": {
+        "type": "string"
+      },
+      "color": {
+        "type": "string"
+      },
+      "emphasis": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "x",
+      "y",
+      "title",
+      "color",
+      "emphasis"
+    ]
+  },
+  "runtime": "web-generator",
+  "schemaVersion": 1,
+  "sourceDuration": {
+    "ticks": 1800000,
+    "timescale": 1000000
+  }
+}

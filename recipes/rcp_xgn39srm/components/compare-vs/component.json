@@ -1,0 +1,76 @@
+{
+  "componentId": "compare-vs",
+  "componentVersion": 1,
+  "descriptionKey": "components.compare-vs.description",
+  "discovery": {
+    "previewExampleId": "default",
+    "summaryEn": "Paired labels over an existing side by side edit."
+  },
+  "entry": "src/main.js",
+  "examples": [
+    {
+      "id": "default",
+      "path": "examples/default.json"
+    },
+    {
+      "id": "variant",
+      "path": "examples/variant.json"
+    }
+  ],
+  "generatorApiVersion": 2,
+  "graphics": {
+    "backend": "webgl2",
+    "library": {
+      "apiVersion": 3,
+      "id": "origin-scene"
+    }
+  },
+  "kind": "origin-generator-component",
+  "logicalSurface": {
+    "width": 1080,
+    "height": 1920
+  },
+  "labelKey": "components.compare-vs.label",
+  "output": {
+    "background": {
+      "mode": "transparent"
+    },
+    "surface": "rgba"
+  },
+  "propsSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "left": {
+        "type": "string"
+      },
+      "right": {
+        "type": "string"
+      },
+      "brand": {
+        "type": "string"
+      },
+      "y": {
+        "type": "number",
+        "minimum": 130,
+        "maximum": 1790
+      },
+      "color": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "left",
+      "right",
+      "brand",
+      "y",
+      "color"
+    ]
+  },
+  "runtime": "web-generator",
+  "schemaVersion": 1,
+  "sourceDuration": {
+    "ticks": 2600000,
+    "timescale": 1000000
+  }
+}

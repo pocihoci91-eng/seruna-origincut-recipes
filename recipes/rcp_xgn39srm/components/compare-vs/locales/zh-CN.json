@@ -1,0 +1,4 @@
+{
+  "components.compare-vs.label": "左右对照",
+  "components.compare-vs.description": "在已有左右分屏上加字。左为原状态，右为已核对的佩戴状态。"
+}

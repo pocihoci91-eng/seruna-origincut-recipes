@@ -1,0 +1,4 @@
+{
+  "components.sleep-steps.label": "两行编号题签",
+  "components.sleep-steps.description": "同一题签跟随多个示范，动作变化时只改编号与短词。"
+}

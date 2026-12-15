@@ -1,0 +1,72 @@
+{
+  "componentId": "soft-note",
+  "componentVersion": 1,
+  "descriptionKey": "components.soft-note.description",
+  "discovery": {
+    "previewExampleId": "default",
+    "summaryEn": "A separate note with up to two lines of text."
+  },
+  "entry": "src/main.js",
+  "examples": [
+    {
+      "id": "default",
+      "path": "examples/default.json"
+    },
+    {
+      "id": "variant",
+      "path": "examples/variant.json"
+    }
+  ],
+  "generatorApiVersion": 2,
+  "graphics": {
+    "backend": "webgl2",
+    "library": {
+      "apiVersion": 3,
+      "id": "origin-scene"
+    }
+  },
+  "kind": "origin-generator-component",
+  "logicalSurface": {
+    "width": 1080,
+    "height": 1920
+  },
+  "labelKey": "components.soft-note.label",
+  "output": {
+    "background": {
+      "mode": "transparent"
+    },
+    "surface": "rgba"
+  },
+  "propsSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "line2": {
+        "type": "string"
+      },
+      "y": {
+        "type": "number",
+        "minimum": 65,
+        "maximum": 1830
+      },
+      "color": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "title",
+      "line2",
+      "y",
+      "color"
+    ]
+  },
+  "runtime": "web-generator",
+  "schemaVersion": 1,
+  "sourceDuration": {
+    "ticks": 3000000,
+    "timescale": 1000000
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "componentId": "gap-marks",
+  "componentVersion": 1,
+  "descriptionKey": "components.gap-marks.description",
+  "discovery": {
+    "previewExampleId": "default",
+    "summaryEn": "A compact fan of five amber attention marks."
+  },
+  "entry": "src/main.js",
+  "examples": [
+    {
+      "id": "default",
+      "path": "examples/default.json"
+    },
+    {
+      "id": "variant",
+      "path": "examples/variant.json"
+    }
+  ],
+  "generatorApiVersion": 2,
+  "graphics": {
+    "backend": "webgl2",
+    "library": {
+      "apiVersion": 3,
+      "id": "origin-scene"
+    }
+  },
+  "kind": "origin-generator-component",
+  "logicalSurface": {
+    "width": 1080,
+    "height": 1920
+  },
+  "labelKey": "components.gap-marks.label",
+  "output": {
+    "background": {
+      "mode": "transparent"
+    },
+    "surface": "rgba"
+  },
+  "propsSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "x": {
+        "type": "number",
+        "minimum": 220,
+        "maximum": 860
+      },
+      "y": {
+        "type": "number",
+        "minimum": 233,
+        "maximum": 1687
+      },
+      "angle": {
+        "type": "number",
+        "minimum": -180,
+        "maximum": 180
+      },
+      "scale": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 1.38
+      },
+      "color": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "x",
+      "y",
+      "angle",
+      "scale",
+      "color"
+    ]
+  },
+  "runtime": "web-generator",
+  "schemaVersion": 1,
+  "sourceDuration": {
+    "ticks": 850000,
+    "timescale": 1000000
+  }
+}

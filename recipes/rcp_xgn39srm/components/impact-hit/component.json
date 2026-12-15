@@ -1,0 +1,74 @@
+{
+  "componentId": "impact-hit",
+  "componentVersion": 1,
+  "descriptionKey": "components.impact-hit.description",
+  "discovery": {
+    "previewExampleId": "default",
+    "summaryEn": "A brief vignette pulse emphasizes a key moment in the footage."
+  },
+  "entry": "src/main.js",
+  "examples": [
+    {
+      "id": "default",
+      "path": "examples/default.json"
+    },
+    {
+      "id": "variant",
+      "path": "examples/variant.json"
+    }
+  ],
+  "generatorApiVersion": 2,
+  "graphics": {
+    "backend": "webgl2",
+    "library": {
+      "apiVersion": 3,
+      "id": "origin-scene"
+    }
+  },
+  "kind": "origin-generator-component",
+  "logicalSurface": {
+    "width": 1080,
+    "height": 1920
+  },
+  "labelKey": "components.impact-hit.label",
+  "output": {
+    "background": {
+      "mode": "transparent"
+    },
+    "surface": "rgba"
+  },
+  "propsSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "x": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1080
+      },
+      "y": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1920
+      },
+      "title": {
+        "type": "string"
+      },
+      "color": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "x",
+      "y",
+      "title",
+      "color"
+    ]
+  },
+  "runtime": "web-generator",
+  "schemaVersion": 1,
+  "sourceDuration": {
+    "ticks": 1400000,
+    "timescale": 1000000
+  }
+}

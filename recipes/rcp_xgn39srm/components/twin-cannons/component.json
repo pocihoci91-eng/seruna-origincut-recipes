@@ -1,0 +1,60 @@
+{
+  "componentId": "twin-cannons",
+  "componentVersion": 1,
+  "descriptionKey": "components.twin-cannons.description",
+  "discovery": {
+    "previewExampleId": "default",
+    "summaryEn": "Two party poppers send confetti across a vertical promotion."
+  },
+  "entry": "src/main.js",
+  "examples": [
+    {
+      "id": "default",
+      "path": "examples/default.json"
+    },
+    {
+      "id": "variant",
+      "path": "examples/variant.json"
+    }
+  ],
+  "generatorApiVersion": 2,
+  "graphics": {
+    "backend": "webgl2",
+    "library": {
+      "apiVersion": 3,
+      "id": "origin-scene"
+    }
+  },
+  "kind": "origin-generator-component",
+  "logicalSurface": {
+    "width": 1080,
+    "height": 1920
+  },
+  "labelKey": "components.twin-cannons.label",
+  "output": {
+    "background": {
+      "mode": "transparent"
+    },
+    "surface": "rgba"
+  },
+  "propsSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "count": {
+        "type": "number",
+        "minimum": 1,
+        "maximum": 560
+      }
+    },
+    "required": [
+      "count"
+    ]
+  },
+  "runtime": "web-generator",
+  "schemaVersion": 1,
+  "sourceDuration": {
+    "ticks": 2000000,
+    "timescale": 1000000
+  }
+}
