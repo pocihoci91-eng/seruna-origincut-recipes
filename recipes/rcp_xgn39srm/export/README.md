@@ -10,9 +10,15 @@
 
 ## 在 OriginCut 对话中直接导出
 
-每台要做包装的电脑只配置一次。双击 setup.cmd，会把工具复制到当前用户本机，生成并复制该机的 MCP 配置。打开 OriginCut 设置 → MCP 服务器 → 导入，粘贴 JSON，预览、确认并启用 seruna-jianying。新建对话，引用 SERUNA 配方并说「把当前时间线导出成剪映逐项编辑工程，顺便导入本机」。设置时请勿把别台电脑的 JSON 直接复制过来。
+在 Windows x64 添加或刷新配方库，开新对话并引用最新配方。保存后说「检查当前时间线并用随配方的工具导出逐项编辑剪映工程，导入本机」。有本地命令和文件写入权限的助手可以直接运行随配方带入项目的 start.cmd，无需另配 MCP。首次执行时按 OriginCut 的权限提示确认。工具只在用户发起时工作，不接管右上角导出菜单。若助手没有终端权限，可以双击项目内这份配方的 export/start.cmd。
 
-配置保存在 %LOCALAPPDATA%\SERUNA\Jianying\1.1\OriginCut-MCP.json。安装到自选位置时，可将 SERUNA_OC_HOME 设为 OriginCut.exe 所在目录。只想手动导出时无需配置 MCP。关闭集成只需在 OriginCut 的 MCP 服务器中停用 seruna-jianying。
+项目内如有 SERUNA包装素材 文件夹，用选材.csv 中的编号和相对路径选用。团队私有媒体单独分发，不随公开订阅下载。复制该文件夹到另一个项目后，等待 OriginCut 完成索引。
+
+## 可选的 MCP 接入
+
+已有旧版连接可继续使用。需要为没有终端的对话启用工具时，双击 setup.cmd，会把工具复制到当前用户本机，生成并复制该机的 MCP 配置。打开 OriginCut 设置 → MCP 服务器 → 导入，粘贴 JSON，预览、确认并启用 seruna-jianying。新建对话，引用 SERUNA 配方并说「把当前时间线导出成剪映逐项编辑工程，顺便导入本机」。设置时请勿把别台电脑的 JSON 直接复制过来。
+
+配置保存在 %LOCALAPPDATA%\SERUNA\Jianying\1.2\OriginCut-MCP.json。安装到自选位置时，可将 SERUNA_OC_HOME 设为 OriginCut.exe 所在目录。只想手动导出时无需配置 MCP。关闭集成只需在 OriginCut 的 MCP 服务器中停用 seruna-jianying。
 
 工具仅按指定的、本机 OriginCut 已登记的工程和保存版本读取项目内媒体，不向网络上传。通过配方库引用不会自动在电脑上安装程序。工具随配方位于 export 目录。从 GitHub 下载仓库 ZIP 后，解压并打开 recipes 下的配方文件夹即可找到。若收到的是离线配方包，在 OriginCut-SERUNA/recipe/export 下查找。
 

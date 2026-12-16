@@ -83,7 +83,7 @@
           }
         ],
         "kind": "composition",
-        "description": "按对白与实拍自动包装，保留独立镜头、字幕、贴纸和音频。含 18 个透明组件和 Windows 剪映逐项导出工具。启用随附的本机工具后可在对话中直接导出。",
+        "description": "按对白与实拍自动包装，保留独立镜头、字幕、贴纸和音频。含 18 个透明组件和 Windows 剪映逐项导出工具。可选用项目内包装素材。支持本地命令的对话可直接导出，免配外部 MCP。",
         "cover": "cover.jpg",
         "dependencies": [
           {
@@ -868,8 +868,8 @@
           "kind": "file",
           "role": "source",
           "mediaType": "text/markdown",
-          "byteSize": 3256,
-          "sha256": "sha256:285d1ecae8030db308b66269adca11b43dd718de294b98aa46bea32421ebed63"
+          "byteSize": 4072,
+          "sha256": "sha256:282f01c156a999f0a25e36c5ff85cffdf695d22b01b1751b764ea68ef7c1b69f"
         },
         {
           "path": "export/export.cjs",
@@ -908,8 +908,8 @@
           "kind": "file",
           "role": "source",
           "mediaType": "application/octet-stream",
-          "byteSize": 7181,
-          "sha256": "sha256:99b77654b3f378c30d7d0467d59116f4d413a93ffb308f86cb350573e8c39fcc"
+          "byteSize": 8077,
+          "sha256": "sha256:a6e6783d6b2ba6597db00f329ed88409ce51f579b4135320029bccd921b46674"
         },
         {
           "path": "export/origin.cjs",
@@ -948,8 +948,8 @@
           "kind": "file",
           "role": "guide",
           "mediaType": "text/markdown",
-          "byteSize": 2983,
-          "sha256": "sha256:85f306f1d3d5444857059670d706d228fc19fc5bd44a4a2ba3011459ee693794"
+          "byteSize": 5266,
+          "sha256": "sha256:c33584d1ea717f328661260b3d2048bf291a84f0768ae3cb08a1188a8d7eba9c"
         },
         {
           "path": "guides/layers.md",
@@ -964,19 +964,19 @@
           "kind": "file",
           "role": "metadata",
           "mediaType": "application/json",
-          "byteSize": 2917,
-          "sha256": "sha256:aa7b038bd6b72389cae8fd8558e5ae71cac9d787adbbd1c0b684abfdee92de71"
+          "byteSize": 2954,
+          "sha256": "sha256:885de5e1749e1087df6af80b4556cbf72da6dce0111ad7d1a30e90b8759b804c"
         },
         {
           "path": "usage.md",
           "kind": "file",
           "role": "guide",
           "mediaType": "text/markdown",
-          "byteSize": 2165,
-          "sha256": "sha256:d46378dc174bcf18fe9b6bedc6371040bcc0fdc00f8f578175dc85a8290395b3"
+          "byteSize": 2386,
+          "sha256": "sha256:8334789ced8b286dfe9dac0971f5ab7d14816845613ea57f76af0ba9f7fb211d"
         }
       ],
-      "contentDigest": "sha256:081962321c10e877048b3d7757345fa0c1e43f5d607bcc4cbccc49ae17d7105a"
+      "contentDigest": "sha256:f76dfb45d6fb9fc40172f63dc56e1ac857ce6d2085058e84c543ddb8a88758a1"
     }
   ]
 }

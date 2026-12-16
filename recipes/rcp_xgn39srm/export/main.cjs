@@ -27,7 +27,7 @@ function serve(){
   if(!req||!('id' in req))return;
   const {id,method,params}=req;
   switch(method){
-   case 'initialize':return send(id,{protocolVersion:['2024-11-05','2025-03-26','2025-06-18','2025-11-25'].includes(params?.protocolVersion)?params.protocolVersion:'2025-06-18',capabilities:{tools:{listChanged:false}},serverInfo:{name:'seruna-jianying',version:'1.1.0'}});
+   case 'initialize':return send(id,{protocolVersion:['2024-11-05','2025-03-26','2025-06-18','2025-11-25'].includes(params?.protocolVersion)?params.protocolVersion:'2025-06-18',capabilities:{tools:{listChanged:false}},serverInfo:{name:'seruna-jianying',version:'1.2.0'}});
    case 'ping':return send(id,{});
    case 'tools/list':return send(id,{tools});
    case 'tools/call':
@@ -38,7 +38,7 @@ function serve(){
  });
 }
 function setup(clipboard){
- const {bun}=runtime(),base=p.join(process.env.LOCALAPPDATA,'SERUNA','Jianying','1.1');
+ const {bun}=runtime(),base=p.join(process.env.LOCALAPPDATA,'SERUNA','Jianying','1.2');
  const dir=p.join(base,'export');
  fs.mkdirSync(dir,{recursive:true});
  for(const f of files){
@@ -58,6 +58,18 @@ function setup(clipboard){
 }
 async function cli(){
  const [op,rootArg,id,output,fps]=process.argv.slice(2);
+ if(op==='--check'||op==='--deliver'){
+  // Only stable OriginCut IDs and literal options are accepted from an agent.
+  if(!/^prj_[A-Za-z0-9_-]+$/.test(rootArg||'')||(id!==undefined&&!/^seq_[A-Za-z0-9_-]+$/.test(id)))throw Error('请使用当前项目 ID 和时间线 ID。');
+  if(op==='--check'){
+   if(output!==undefined)throw Error('检查只接受项目 ID 和可选的时间线 ID。');
+   console.log(JSON.stringify(call('seruna_check',{project:rootArg,sequenceId:id})));return;
+  }
+  if(!id||!['package','install'].includes(output)||process.argv.length>7||(fps!==undefined&&(!/^\d+(?:\.\d+)?$/.test(fps)||+fps<1||+fps>120)))throw Error('请指定时间线 ID、package 或 install 及可选帧率。');
+  const args={project:rootArg,sequenceId:id,install:output==='install'};
+  if(fps!==undefined)args.fps=Number(fps);
+  console.log(JSON.stringify(call('seruna_export',args)));return;
+ }
  if(op==='--mcp')return serve();
  if(op==='--setup'||op==='--setup-copy')return setup(op==='--setup-copy');
  if(op==='--list')return console.log(JSON.stringify(listSequences(rootArg)));
