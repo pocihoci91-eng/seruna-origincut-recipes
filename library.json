@@ -948,8 +948,8 @@
           "kind": "file",
           "role": "guide",
           "mediaType": "text/markdown",
-          "byteSize": 5266,
-          "sha256": "sha256:c33584d1ea717f328661260b3d2048bf291a84f0768ae3cb08a1188a8d7eba9c"
+          "byteSize": 6044,
+          "sha256": "sha256:5cfbb99f2c4a22317ce22548e8a735b4a4e4204a3a9e350e9124b744a0e168a5"
         },
         {
           "path": "guides/layers.md",
@@ -976,7 +976,7 @@
           "sha256": "sha256:8334789ced8b286dfe9dac0971f5ab7d14816845613ea57f76af0ba9f7fb211d"
         }
       ],
-      "contentDigest": "sha256:f76dfb45d6fb9fc40172f63dc56e1ac857ce6d2085058e84c543ddb8a88758a1"
+      "contentDigest": "sha256:7016ac290a156722bec7ba77e3cb2d89cfcf5c8af8d2af27296803c27221136e"
     }
   ]
 }
