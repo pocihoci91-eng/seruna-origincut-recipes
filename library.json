@@ -83,7 +83,7 @@
           }
         ],
         "kind": "composition",
-        "description": "一份竖屏剪辑配方，按当前对白和实拍自动安排开场、产品展示与收尾。含 18 个透明组件，可改字、调色、移位。活动只按当期授权口播使用。",
+        "description": "按对白与实拍自动包装，保留独立镜头、字幕、贴纸和音频。含 18 个透明组件和 Windows 剪映逐项导出工具。启用随附的本机工具后可在对话中直接导出。",
         "cover": "cover.jpg",
         "dependencies": [
           {
@@ -103,6 +103,18 @@
             "path": "guides/layers.md",
             "title": "18 个透明组件与声音落点",
             "readWhen": "添加花字、比较标记、转场、声音和调整位置时阅读。"
+          },
+          {
+            "path": "guides/jianying.md",
+            "title": "逐项导出剪映工程",
+            "readWhen": "开始剪辑、添加包装、分轨交付、在剪映继续编辑或在其他电脑使用时阅读。"
+          }
+        ],
+        "additionalFiles": [
+          {
+            "path": "export",
+            "kind": "directory",
+            "role": "source"
           }
         ]
       },
@@ -852,12 +864,92 @@
           "sha256": "sha256:3f097df33545ff3caf7ce64db6301b4b58e3aee3cc189c876afb6c27dfb877f8"
         },
         {
+          "path": "export/README.md",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "text/markdown",
+          "byteSize": 3256,
+          "sha256": "sha256:285d1ecae8030db308b66269adca11b43dd718de294b98aa46bea32421ebed63"
+        },
+        {
+          "path": "export/export.cjs",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/octet-stream",
+          "byteSize": 11946,
+          "sha256": "sha256:0ff13fb0eb2f56136dab2cb000cdd5324248b27086e3314c474e6ffbfef28fc4"
+        },
+        {
+          "path": "export/graphics.py",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/octet-stream",
+          "byteSize": 26182,
+          "sha256": "sha256:319bf1065faad16409ff33b86f0ec18c091649ad4f13ea424e0d27ce651bd425"
+        },
+        {
+          "path": "export/import.cmd",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/octet-stream",
+          "byteSize": 9693,
+          "sha256": "sha256:0dc57534300373430f253a51324244bbe40471394d1c4ae4453561af93f9efda"
+        },
+        {
+          "path": "export/jianying.cjs",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/octet-stream",
+          "byteSize": 19799,
+          "sha256": "sha256:2bf6c4a9b2e4717108132e3c87a023f8bcf9e959e298352a9c83a35845e21a15"
+        },
+        {
+          "path": "export/main.cjs",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/octet-stream",
+          "byteSize": 7181,
+          "sha256": "sha256:99b77654b3f378c30d7d0467d59116f4d413a93ffb308f86cb350573e8c39fcc"
+        },
+        {
+          "path": "export/origin.cjs",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/octet-stream",
+          "byteSize": 24212,
+          "sha256": "sha256:e646be8133a4a542b5209c2cbe70fefae7598f394c4385f36e3eedb9af79c57c"
+        },
+        {
+          "path": "export/setup.cmd",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/octet-stream",
+          "byteSize": 651,
+          "sha256": "sha256:c5b7f9b44b407732cb0d38a97e4d9f47cc1268b4b7b6c8c6b47fb7eea377d8cc"
+        },
+        {
+          "path": "export/start.cmd",
+          "kind": "file",
+          "role": "source",
+          "mediaType": "application/octet-stream",
+          "byteSize": 641,
+          "sha256": "sha256:ef471ea2a574514e7c65d93a5383a7acce7f1c68561286e950f3f695683d32d3"
+        },
+        {
           "path": "guides/edit.md",
           "kind": "file",
           "role": "guide",
           "mediaType": "text/markdown",
           "byteSize": 4570,
           "sha256": "sha256:75f58c87f057bfaf618873702a8f282f59d48442a13b1dda6fecebf85c91fbfe"
+        },
+        {
+          "path": "guides/jianying.md",
+          "kind": "file",
+          "role": "guide",
+          "mediaType": "text/markdown",
+          "byteSize": 2983,
+          "sha256": "sha256:85f306f1d3d5444857059670d706d228fc19fc5bd44a4a2ba3011459ee693794"
         },
         {
           "path": "guides/layers.md",
@@ -872,19 +964,19 @@
           "kind": "file",
           "role": "metadata",
           "mediaType": "application/json",
-          "byteSize": 2576,
-          "sha256": "sha256:5005d821aca366ffa72f705044784c7c74fe50beaa746b42b62ba5c49bba3df6"
+          "byteSize": 2917,
+          "sha256": "sha256:aa7b038bd6b72389cae8fd8558e5ae71cac9d787adbbd1c0b684abfdee92de71"
         },
         {
           "path": "usage.md",
           "kind": "file",
           "role": "guide",
           "mediaType": "text/markdown",
-          "byteSize": 1810,
-          "sha256": "sha256:d2ab6af5a8fff3e80dd93df552cac9b5a425c7f2072c6ddb315d37e0f98a3957"
+          "byteSize": 2165,
+          "sha256": "sha256:d46378dc174bcf18fe9b6bedc6371040bcc0fdc00f8f578175dc85a8290395b3"
         }
       ],
-      "contentDigest": "sha256:f7e1a7dbd44dd85d19a2dae8072b94b432e7db14b6a71d2d0ae75e77dabb8209"
+      "contentDigest": "sha256:081962321c10e877048b3d7757345fa0c1e43f5d607bcc4cbccc49ae17d7105a"
     }
   ]
 }

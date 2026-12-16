@@ -78,7 +78,7 @@
     }
   ],
   "kind": "composition",
-  "description": "一份竖屏剪辑配方，按当前对白和实拍自动安排开场、产品展示与收尾。含 18 个透明组件，可改字、调色、移位。活动只按当期授权口播使用。",
+  "description": "按对白与实拍自动包装，保留独立镜头、字幕、贴纸和音频。含 18 个透明组件和 Windows 剪映逐项导出工具。启用随附的本机工具后可在对话中直接导出。",
   "cover": "cover.jpg",
   "dependencies": [
     {
@@ -98,6 +98,18 @@
       "path": "guides/layers.md",
       "title": "18 个透明组件与声音落点",
       "readWhen": "添加花字、比较标记、转场、声音和调整位置时阅读。"
+    },
+    {
+      "path": "guides/jianying.md",
+      "title": "逐项导出剪映工程",
+      "readWhen": "开始剪辑、添加包装、分轨交付、在剪映继续编辑或在其他电脑使用时阅读。"
+    }
+  ],
+  "additionalFiles": [
+    {
+      "path": "export",
+      "kind": "directory",
+      "role": "source"
     }
   ]
 }
